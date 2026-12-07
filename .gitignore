@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Model weights
+*.pt
+*.pth
+*.onnx
+
+# Datasets
+datasets/*
+!datasets/images/.gitkeep
+!datasets/videos/.gitkeep
+
+# Generated results
+runs/
+results/*
+!results/graphs/.gitkeep
+!results/metrics/.gitkeep
+
+# IDE
+.vscode/
